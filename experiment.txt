@@ -1,0 +1,8 @@
+Experiment 1: Public SaaS
+
+GitHub is a cloud-based platform
+used for source code hosting and
+version control.
+
+It supports collaboration and
+project management.
